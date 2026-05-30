@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+logs/
+
+# 数据缓存
+*.parquet
+*.csv
+*.pkl
+
+# 临时文件
+today_result.txt
+report.html
+run_demo.bat
+demo_fetch.py
+fetch_and_report.py
+grab_today.py
+grab_today_v2.py
+grab_today_v3.py
+main_new.py
+
+# 环境
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
