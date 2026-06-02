@@ -15,21 +15,22 @@ venv/
 # 日志
 logs/
 
-# 数据缓存
+# 数据缓存 & 采集输出
+data/
 *.parquet
-*.csv
 *.pkl
 
-# 临时文件
+# 临时测试文件
+test_*.py
+test_*.txt
 today_result.txt
 report.html
 run_demo.bat
 demo_fetch.py
 fetch_and_report.py
-grab_today.py
-grab_today_v2.py
-grab_today_v3.py
+grab_today*.py
 main_new.py
+collect_kline.py
 
 # 环境
 .env
